@@ -977,7 +977,6 @@ section {
 }
 
 .sh span {
-  font-style: italic;
   background: linear-gradient(135deg, #1558e8, #223ccf, #0891b2);
   -webkit-background-clip: text;
   background-clip: text;
@@ -1317,7 +1316,7 @@ section {
 }
 
 .sp-h span {
-  font-style: italic;
+
   background: linear-gradient(135deg, #1558e8, #223ccf, #0891b2);
   -webkit-background-clip: text;
   background-clip: text;
@@ -1945,15 +1944,19 @@ section {
 
 /* FORM DESIGN */
 .cta-form {
+
+   width: 85%;
+  
+    border-radius: 15px;
+    padding: 20px;
   background: rgba(255, 255, 255, 0.1);
-  padding: 28px;
-  border-radius: 16px;
   backdrop-filter: blur(10px);
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 
+  
 /* inputs */
 .cta-form input,
 .cta-form textarea {
@@ -1997,7 +2000,6 @@ section {
     text-align: center;
   }
 }
-
 
 
 /* overlay */
@@ -2085,7 +2087,6 @@ section {
   border-radius: 8px;
   cursor: pointer;
 }
-
 
 
 /* ─── FOOTER ─── */
